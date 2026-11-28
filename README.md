@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **Retired on 2026-11-28.** Momus's test checks (tautologies, mock hygiene, mock drift) now run inside [Knossos](https://github.com/AraneaDev/knossos),
+> which already parses TypeScript, PHP, Python and Rust for its architecture graph. This
+> repository is archived and read-only; use Knossos's `audit_tests`,
+> `verify_test_doubles`, `check_fixtures` and `synthesize_mock` tools instead.
+
 <div align="center">
 
 # Momus-MCP
